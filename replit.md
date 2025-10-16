@@ -6,9 +6,14 @@ Greator Software is a professional corporate website for an AI-based software de
 
 ## Recent Changes
 
-**October 16, 2025**: Complete website implementation
+**October 16, 2025**: Complete website implementation with new sections
 - Added professional corporate background images (modern office, conference room, business spaces) for hero, about, and services sections
 - Implemented all required sections: Home (hero), CEO/Testimonial placeholders, About Us, Services, Portfolio, Contact, and Careers
+- **NEW**: Added Blog/Resources section featuring technical articles, company news, and industry tips
+- **NEW**: Added Awards & Certifications section showcasing industry recognition, ISO certification, and partnership badges
+- **NEW**: Added Life at Greator Software section highlighting company culture, team activities, work-life balance, and core values
+- Updated navigation menu to include Blog, Awards, and Life@Greator links
+- Added Chennai head office and Perambalur branch office contact information with mobile numbers
 - Created comprehensive CSS with responsive design, animations, and professional tech aesthetic
 - Developed JavaScript for navigation, smooth scrolling, form validation, and scroll-reveal animations
 - Showcased portfolio projects: Evolve Sports Event Management, KKP Transports, Skywave Power Solutions
