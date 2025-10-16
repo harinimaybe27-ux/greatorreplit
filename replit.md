@@ -7,7 +7,7 @@ Greator Software is a professional corporate website for an AI-based software de
 ## Recent Changes
 
 **October 16, 2025**: Complete website implementation
-- Added professional tech/AI-themed background images for hero, about, and services sections
+- Added professional corporate background images (modern office, conference room, business spaces) for hero, about, and services sections
 - Implemented all required sections: Home (hero), CEO/Testimonial placeholders, About Us, Services, Portfolio, Contact, and Careers
 - Created comprehensive CSS with responsive design, animations, and professional tech aesthetic
 - Developed JavaScript for navigation, smooth scrolling, form validation, and scroll-reveal animations
